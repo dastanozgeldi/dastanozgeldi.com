@@ -26,7 +26,6 @@ export function Linkedin() {
 
 export const SOCIALS = [
   { label: "github", href: "https://github.com/dastanozgeldi", Icon: Github },
-  { label: "x", href: "https://x.com/dastanozgeldi", Icon: XLogo },
   {
     label: "linkedin",
     href: "https://linkedin.com/in/dastanozgeldi",
