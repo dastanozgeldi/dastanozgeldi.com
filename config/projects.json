@@ -15,6 +15,13 @@
       "bannerId": "UXFGY7LlErcgYLPR6NkN1DRmibKkojeBWUv9hqTl4aFwS50u"
     },
     {
+      "name": "qaryz",
+      "description": "friend group debt tracker",
+      "href": "https://qaryz.com",
+      "tag": "finance",
+      "bannerId": "UXFGY7LlErcgu6Usefre29P4yAUbpBZ03nM7dSYx8HwcmlXj"
+    },
+    {
       "name": "kelbet til",
       "description": "all kazakh literature collected in one place.",
       "href": "https://kelbet-til.kz",
@@ -41,55 +48,6 @@
       "href": "https://sharik-jargysh-leaderboard.vercel.app",
       "tag": "leaderboard",
       "bannerId": "UXFGY7LlErcgKomnYWgbpxlh0cf68dRe1ktO2suUw7DN4vnz"
-    },
-    {
-      "name": "qal.ai",
-      "description": "learn anything in detail by generating graphs of related topics.",
-      "href": "https://qalai.vercel.app",
-      "tag": "n! incubator",
-      "bannerId": "UXFGY7LlErcg4Vi1En25gHNPA7GoxqkyKFrdjLSlau68ibMJ"
-    },
-    {
-      "name": "nis phm almaty",
-      "description": "my school requested a modern-looking website, and I delivered.",
-      "href": "https://fmalmnis.vercel.app",
-      "tag": "school",
-      "bannerId": "UXFGY7LlErcgoGzI4hpPkQt1WgzPsxSCcTMZANnYRhBvpVEd"
-    },
-    {
-      "name": "nis media league",
-      "description": "a website for our school's soccer tournament held by me and my team.",
-      "href": "https://nis-media-league.vercel.app",
-      "tag": "school",
-      "bannerId": "UXFGY7LlErcgqZXe4R3lMVZbvuwpLG54oQtK07k3BjTHFcXJ"
-    },
-    {
-      "name": "nis sheker",
-      "description": "this website was developed for presidential elections in our school.",
-      "href": "https://sheker.vercel.app",
-      "tag": "3400+ visitors",
-      "bannerId": "UXFGY7LlErcgvdmr6RKMFPGtm9s3w4HYzyea6xjO8do51TuX"
-    },
-    {
-      "name": "qysqa",
-      "description": "my very own url shortener with a 🇰🇿 name.",
-      "href": "https://qysqa.vercel.app",
-      "tag": "baby project",
-      "bannerId": "UXFGY7LlErcgRMsO7Cil5LyhIO3toeN04HSFn9zdc68DxKCf"
-    },
-    {
-      "name": "nis computer science week",
-      "description": "a website quickly designed for our school's computer science week.",
-      "href": "https://ict-dekada.vercel.app",
-      "tag": "school",
-      "bannerId": "UXFGY7LlErcg0F7c2DJAaDjemqb3cPuwOtXUKo1YGRr27Jn5"
-    },
-    {
-      "name": "joldar",
-      "description": "kazakhstan road quality report web app",
-      "href": "/",
-      "tag": "2021",
-      "bannerId": "UXFGY7LlErcgIQx8aWt06e5dg3bv9VhAT8Y4qmOUrpsLkzR1"
     }
   ]
 }
