@@ -12,6 +12,22 @@ yarn dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+## Blog image previews
+
+Markdown images use Next.js Image with a tiny, inline blurred preview and their
+original aspect ratio, so the page reserves space before the full image loads.
+Previews are stored in `config/blog-images.json`; no image-host request is needed
+to display them.
+
+After adding image URLs to a post, run `pnpm images:generate` and commit the updated
+JSON. Add any new image host to `images.remotePatterns` in `next.config.js` as well.
+Use `pnpm images:generate --refresh` to regenerate existing previews. If a source
+is unavailable, its previous preview is retained; sources without previews render
+as ordinary lazy-loaded images. Animated images keep their animation.
+
+To see the loading effect locally, open browser DevTools, select **Network**, turn
+on **Disable cache**, choose **Slow 3G**, and reload a post.
+
 You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
 
 [API routes](https://nextjs.org/docs/api-routes/introduction) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.

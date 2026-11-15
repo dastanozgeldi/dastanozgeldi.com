@@ -14,6 +14,12 @@ const nextConfig = {
         port: "",
         pathname: "/a/u0e5kx6sa4/**",
       },
+      { protocol: "https", hostname: "image.uniqlo.com", pathname: "/UQ/**" },
+      { protocol: "https", hostname: "tapsyr.dosek.xyz", pathname: "/card.png" },
+      { protocol: "https", hostname: "reactjs.org", pathname: "/logo-og.png" },
+      { protocol: "https", hostname: "i.imgur.com", pathname: "/WugTQUU.png" },
+      { protocol: "https", hostname: "s.yimg.com", pathname: "/uu/api/res/**" },
+      { protocol: "https", hostname: "admin.itsnicethat.com", pathname: "/images/**" },
     ],
   },
   async rewrites() {
